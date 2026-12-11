@@ -18,7 +18,7 @@ def visa_huvudmeny() -> None:
 
     elif val == "3":
         print("Hejdå!")
-        return False # Väldigt meh sätt att gå ut ur ett program på men det fungerar
+        return False
 
     else:
         print("Ogiltigt val.")
